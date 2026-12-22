@@ -257,3 +257,5 @@ dl.facts div{align-items:start}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+.c-side .phone{display:block;width:fit-content;max-width:100%;overflow-wrap:anywhere}
+.phone.mail{font-size:clamp(1.15rem,3vw,1.9rem);border-bottom-width:2px}
